@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Off the Grid — кофейня на Гастелло 16 в Санкт-Петербурге. Свежеобжаренный кофе, уютная атмосфера, авторские десерты.">
+  <title>Off the Grid — кофейня в Санкт-Петербурге</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== ШАПКА ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo">
+        <span class="logo__icon">◉</span>
+        <span class="logo__text">Off the Grid</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#home" class="nav__link active">Главная</a>
+        <a href="#menu" class="nav__link">Меню</a>
+        <a href="#about" class="nav__link">О нас</a>
+        <a href="#gallery" class="nav__link">Галерея</a>
+        <a href="#contacts" class="nav__link">Контакты</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero__blobs">
+      <div class="blob blob--1"></div>
+      <div class="blob blob--2"></div>
+      <div class="blob blob--3"></div>
+    </div>
+    <div class="container hero__inner">
+      <p class="hero__label">кофейня · санкт-петербург</p>
+      <h1 class="hero__title">
+        Кофе, что <span class="accent">вне сети</span>.<br>
+        Атмосфера — вне времени.
+      </h1>
+      <p class="hero__subtitle">
+        Маленькая кофейня на Гастелло 16, где зерно обжаривают вручную, а гости становятся друзьями.
+      </p>
+      <div class="hero__actions">
+        <a href="#menu" class="btn btn--primary">Смотреть меню</a>
+        <a href="#contacts" class="btn btn--ghost">Забронировать столик</a>
+      </div>
+      <div class="hero__meta">
+        <div><strong>12+</strong><span>сортов зерна</span></div>
+        <div><strong>7:30–22:00</strong><span>ежедневно</span></div>
+        <div><strong>4.9★</strong><span>рейтинг гостей</span></div>
+      </div>
+    </div>
+    <div class="hero__scroll">листайте вниз ↓</div>
+  </section>
+
+  <!-- ===== МЕНЮ (ВКЛАДКИ) ===== -->
+  <section class="section" id="menu">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__tag">01 — меню</span>
+        <h2 class="section__title">Что у нас в чашке</h2>
+        <p class="section__desc">Свежая обжарка, ручное приготовление и десерты, которые тают быстрее, чем остывает эспрессо.</p>
+      </div>
+
+      <div class="tabs reveal">
+        <div class="tabs__buttons">
+          <button class="tab-btn active" data-tab="coffee">Кофе</button>
+          <button class="tab-btn" data-tab="desserts">Десерты</button>
+          <button class="tab-btn" data-tab="breakfast">Завтраки</button>
+        </div>
+
+        <div class="tabs__panels">
+          <div class="tab-panel active" data-panel="coffee">
+            <div class="menu-item"><div><h4>Эспрессо</h4><p>плотный, шоколадный</p></div><span>180 ₽</span></div>
+            <div class="menu-item"><div><h4>Капучино</h4><p>бархатная пенка</p></div><span>260 ₽</span></div>
+            <div class="menu-item"><div><h4>Флэт уайт</h4><p>двойной шот, чуть молока</p></div><span>280 ₽</span></div>
+            <div class="menu-item"><div><h4>Раф «Карамель»</h4><p>сливки, ваниль, карамель</p></div><span>320 ₽</span></div>
+            <div class="menu-item"><div><h4>Фильтр V60</h4><p>эфиопия, цитрус</p></div><span>290 ₽</span></div>
+            <div class="menu-item"><div><h4>Матча-латте</h4><p>церемониальная матча</p></div><span>300 ₽</span></div>
+          </div>
+
+          <div class="tab-panel" data-panel="desserts">
+            <div class="menu-item"><div><h4>Чизкейк «Нью-Йорк»</h4><p>классика</p></div><span>320 ₽</span></div>
+            <div class="menu-item"><div><h4>Круассан с миндалём</h4><p>свежий, слоистый</p></div><span>240 ₽</span></div>
+            <div class="menu-item"><div><h4>Тирамису</h4><p>авторский</p></div><span>340 ₽</span></div>
+            <div class="menu-item"><div><h4>Брауни</h4><p>тёмный шоколад</p></div><span>260 ₽</span></div>
+            <div class="menu-item"><div><h4>Наполеон</h4><p>домашний</p></div><span>300 ₽</span></div>
+          </div>
+
+          <div class="tab-panel" data-panel="breakfast">
+            <div class="menu-item"><div><h4>Сырники</h4><p>со сметаной и джемом</p></div><span>380 ₽</span></div>
+            <div class="menu-item"><div><h4>Скрэмбл</h4><p>на тосте с авокадо</p></div><span>420 ₽</span></div>
+            <div class="menu-item"><div><h4>Овсянка</h4><p>с ягодами и мёдом</p></div><span>290 ₽</span></div>
+            <div class="menu-item"><div><h4>Сэндвич с лососем</h4><p>чиабатта, крем-чиз</p></div><span>450 ₽</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== О НАС ===== -->
+  <section class="section section--dark" id="about">
+    <div class="container about">
+      <div class="about__media reveal">
+        <!-- Фото интерьера кофейни -->
+        <img src="images/about.jpg" alt="Интерьер кофейни Off the Grid на Гастелло 16">
+        <div class="about__badge">с 2021</div>
+      </div>
+      <div class="about__content reveal">
+        <span class="section__tag">02 — о нас</span>
+        <h2 class="section__title">Место, где время идёт медленнее</h2>
+        <p>
+          Off the Grid — это не про вайфай и не про спешку. Это про чашку, которую хочется держать двумя руками,
+          про скрип деревянных стульев и запах свежемолотого зерна, который встречает вас ещё на пороге.
+        </p>
+        <p>
+          Мы открылись в 2021 году на тихой Гастелло, чтобы варить кофе для соседей — и остались ради тех,
+          кто возвращается каждое утро. Зерно обжариваем небольшими партиями, молоко берём у локальной фермы,
+          а десерты печём сами каждую ночь. Никаких полуфабрикатов, никаких сетевых стандартов.
+        </p>
+        <p>
+          Здесь можно поработать в тишине до обеда, встретиться с друзьями вечером или просто посидеть у окна
+          с книгой. Мы верим: кофейня — это не точка на карте, это пауза между делами.
+        </p>
+        <div class="about__stats">
+          <div><strong>3</strong><span>года на Гастелло</span></div>
+          <div><strong>12+</strong><span>сортов зерна</span></div>
+          <div><strong>∞</strong><span>чашек налито</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ГАЛЕРЕЯ ===== -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__tag">03 — галерея</span>
+        <h2 class="section__title">Атмосфера в кадре</h2>
+        <p class="section__desc">Немного о том, как выглядит наш день — от первого эспрессо до последнего гостя.</p>
+      </div>
+
+      <div class="gallery reveal">
+        <figure class="gallery__item">
+          <img src="images/gallery1.jpg" alt="Утренний эспрессо в кофейне Off the Grid">
+          <figcaption>утренний эспрессо</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="images/gallery2.jpg" alt="Латте-арт от бариста">
+          <figcaption>латте-арт от бариста</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="images/gallery3.jpg" alt="Наш зал и посадочные места">
+          <figcaption>наш зал</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="images/gallery4.jpg" alt="Свежая выпечка и десерты">
+          <figcaption>свежая выпечка</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== КОНТАКТЫ ===== -->
+  <section class="section section--dark" id="contacts">
+    <div class="container contacts">
+      <div class="contacts__info reveal">
+        <span class="section__tag">04 — контакты</span>
+        <h2 class="section__title">Заходите на чашку</h2>
+        <p>Оставьте заявку на бронь столика или просто напишите — ответим быстро.</p>
+
+        <ul class="contacts__list">
+          <li>
+            <span class="contacts__label">Адрес</span>
+            <span>г. Санкт-Петербург, ул. Гастелло, 16</span>
+          </li>
+          <li>
+            <span class="contacts__label">Телефон</span>
+            <a href="tel:+78005553535">8 (800) 555-35-35</a>
+          </li>
+          <li>
+            <span class="contacts__label">Email</span>
+            <a href="mailto:kseniaklesova61@gmail.com">kseniaklesova61@gmail.com</a>
+          </li>
+          <li>
+            <span class="contacts__label">Часы работы</span>
+            <span>ежедневно, 7:30 — 22:00</span>
+          </li>
+        </ul>
+      </div>
+
+      <form class="form reveal" id="contactForm" novalidate>
+        <h3 class="form__title">Оставить заявку</h3>
+
+        <label class="form__field">
+          <span>Имя</span>
+          <input type="text" name="name" placeholder="Как к вам обращаться?" required>
+        </label>
+
+        <label class="form__field">
+          <span>Email</span>
+          <input type="email" name="email" placeholder="you@example.com" required>
+        </label>
+
+        <label class="form__field">
+          <span>Сообщение</span>
+          <textarea name="message" rows="4" placeholder="Например: столик на двоих в субботу в 18:00" required></textarea>
+        </label>
+
+        <button type="submit" class="btn btn--primary btn--full">Отправить заявку</button>
+        <p class="form__status" id="formStatus" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== ФУТЕР ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo__icon">◉</span>
+        <span>Off the Grid</span>
+      </div>
+
+      <div class="footer__socials">
+        <!-- VK — рабочая ссылка на профиль -->
+        <a href="https://vk.ru/id440035287" target="_blank" rel="noopener" class="social" aria-label="Профиль VK">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+            <path d="M13.16 18c-6.05 0-9.66-4.18-9.8-11.12h3.06c.1 5.1 2.44 7.27 4.24 7.7V6.88h2.9v4.35c1.78-.19 3.62-2.19 4.24-4.35h2.88a8.5 8.5 0 0 1-3.83 5.5 8.7 8.7 0 0 1 4.42 5.62h-3.17c-.63-1.94-2.31-3.45-4.54-3.67V18h-.4Z"/>
+          </svg>
+          <span>VK</span>
+        </a>
+        <!-- Telegram — рабочая ссылка @KKE_k8 -->
+        <a href="https://t.me/KKE_k8" target="_blank" rel="noopener" class="social" aria-label="Telegram @KKE_k8">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+            <path d="M21.9 4.3 18.7 19.4c-.24 1.06-.87 1.32-1.76.82l-4.86-3.58-2.35 2.26c-.26.26-.48.48-.98.48l.35-4.96 9.02-8.15c.4-.35-.08-.55-.6-.2L5.4 13.4l-4.8-1.5c-1.04-.33-1.06-1.04.22-1.54L20.46 2.8c.87-.32 1.63.2 1.44 1.5Z"/>
+          </svg>
+          <span>Telegram</span>
+        </a>
+      </div>
+
+      <div class="footer__copy">
+        © <span id="year"></span> Off the Grid. Все права защищены.
+        <span class="footer__author">Выполнила: Клёсова К.Е. · Группа 2646</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
